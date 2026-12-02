@@ -1,0 +1,123 @@
+import 'package:yathra_care/core/constants/app_images.dart';
+import 'package:yathra_care/core/network/dio_client.dart';
+import 'package:yathra_care/features/vehicle_details/data/models/vehicle_detail_model.dart';
+
+class VehicleDetailsRepository {
+  final DioClient dioClient;
+
+  VehicleDetailsRepository({DioClient? dioClient})
+      : dioClient = dioClient ?? DioClient.instance;
+
+  Future<List<VehicleDetailModel>> fetchVehicleDetailingServices() async {
+    return getMockVehicleDetailingServices();
+  }
+
+  List<VehicleDetailModel> getMockVehicleDetailingServices() {
+    return const [
+      VehicleDetailModel(
+        id: 'vd1',
+        name: 'Auto Care Hub',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.8,
+        reviewCount: 12,
+        distanceText: '2.4 km',
+        locationText: 'Vengode, TVM',
+        phoneNumber: '+91 98765 43230',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 2999.0,
+        priceStartsFromPeriod: 'month',
+        servicesOffered: ['Ceramic Coating', 'Paint protection', 'Paint Correction', 'Tyre Dressing'],
+        experience: '5+Yrs Exp',
+        jobsCompleted: '20+',
+        workArea: 'Around 20 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Auto Care Hub is a professional vehicle detailing services focused on restoring your car\'s shine, enhancing its appearance, and keeping it looking clean, fresh, and well-maintained protect its finish, and keep every detail looking fresh and clean.',
+        photoCount: 10,
+        etaText: '5 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '10+Workers',
+        isVerified: true,
+      ),
+      VehicleDetailModel(
+        id: 'vd2',
+        name: 'Auto Care Hub',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.8,
+        reviewCount: 12,
+        distanceText: '2.4 km',
+        locationText: 'Vengode, TVM',
+        phoneNumber: '+91 98765 43231',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 3499.0,
+        priceStartsFromPeriod: 'month',
+        servicesOffered: ['Ceramic Coating', 'Paint protection', 'Paint Correction', 'Tyre Dressing'],
+        experience: '5+Yrs Exp',
+        jobsCompleted: '15+',
+        workArea: 'Around 20 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Auto Care Hub is a professional vehicle detailing services focused on restoring your car\'s shine, enhancing its appearance, and keeping it looking clean, fresh, and well-maintained protect its finish, and keep every detail looking fresh and clean.',
+        photoCount: 10,
+        etaText: '5 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '10+Workers',
+        isVerified: true,
+      ),
+      VehicleDetailModel(
+        id: 'vd3',
+        name: 'Auto Care Hub',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.8,
+        reviewCount: 12,
+        distanceText: '2.4 km',
+        locationText: 'Vengode, TVM',
+        phoneNumber: '+91 98765 43232',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: false,
+        priceStartsFrom: 3999.0,
+        priceStartsFromPeriod: 'month',
+        servicesOffered: ['Ceramic Coating', 'Paint protection', 'Paint Correction', 'Tyre Dressing'],
+        experience: '5+Yrs Exp',
+        jobsCompleted: '30+',
+        workArea: 'Around 20 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Auto Care Hub is a professional vehicle detailing services focused on restoring your car\'s shine, enhancing its appearance, and keeping it looking clean, fresh, and well-maintained protect its finish, and keep every detail looking fresh and clean.',
+        photoCount: 10,
+        etaText: '5 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '10+Workers',
+        isVerified: true,
+      ),
+      VehicleDetailModel(
+        id: 'vd4',
+        name: 'Auto Care Hub',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.8,
+        reviewCount: 12,
+        distanceText: '2.4 km',
+        locationText: 'Vengode, TVM',
+        phoneNumber: '+91 98765 43233',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 3999.0,
+        priceStartsFromPeriod: 'month',
+        servicesOffered: ['Ceramic Coating', 'Paint protection', 'Paint Correction', 'Tyre Dressing'],
+        experience: '5+Yrs Exp',
+        jobsCompleted: '30+',
+        workArea: 'Around 20 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Auto Care Hub is a professional vehicle detailing services focused on restoring your car\'s shine, enhancing its appearance, and keeping it looking clean, fresh, and well-maintained protect its finish, and keep every detail looking fresh and clean.',
+        photoCount: 10,
+        etaText: '5 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '10+Workers',
+        isVerified: true,
+      ),
+    ];
+  }
+}

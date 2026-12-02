@@ -1,0 +1,1119 @@
+Provider Onboarding – Service API Specification
+Request bodies, parameters, and service-specific notes
+POST /api/onboarding/workshop
+reqeust body 
+{
+  "business_name": "ABC Motors",
+  "owner_name": "John Davis",
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+  "service_radius": "10km",
+  "vehicles_supported": [
+    "Two Wheeler / Bike",
+    "Four Wheeler / Car",
+    "Three Wheeler / Auto",
+    "Commercial Vehicle",
+    "Heavy Vehicle (Bus / Truck)",
+    "Electric Vehicle (EV)"
+  ],
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata",
+    "Mahindra",
+    "Toyota",
+    "Honda"
+  ],
+  "about": "Full-service automobile workshop",
+  "years_of_experience": 5,
+  "customers_served": 250,
+  "payment_methods": [
+    "Cash",
+    "UPI",
+    "Card",
+    "Net Banking"
+  ],
+  "working_days": "Mon-Sun",
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Notes
+- locations must support multiple locations/branches.
+- + Add Vehicle Type means custom vehicle types should also be accepted.
+- + Add Brand means custom brands should also be accepted.
+- customers_served is optional.
+- about is optional.
+- Payment methods are multi-select.
+Fuel
+POST /api/onboarding/fuel
+Request Body
+{
+  "business_name": "ABC Motors",
+  "owner_name": "John Davis",
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+  "service_radius": "10km",
+  "fuel_types": [
+    "Petrol",
+    "Diesel",
+    "CNG",
+    "EV Charging"
+  ],
+  "station_amenities": [
+    "Restroom",
+    "Vehicle Wash",
+    "Air Filling",
+    "Oil Change",
+    "Nitrogen Air",
+    "Lubricants",
+    "ATM"
+  ],
+  "station_highlights": [
+    "24x7 Service",
+    "Digital Payments",
+    "Clean Washroom",
+    "Card Accepted",
+    "Quick Service"
+  ],
+  "pre_order_fuel_available": true,
+  "working_days": "Mon-Sun",
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Taxi Service
+POST /api/onboarding/taxi-service
+Request Body
+{
+  "business_name": "ABC Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata"
+  ],
+
+  "vehicle_types": [
+    "Sedan",
+    "SUV",
+    "Hatchback",
+    "Premium"
+  ],
+
+  "taxi_fleet_cars": [
+    {
+      "model_name": "Maruti Dzire",
+      "registration_number": "KL01AB1234",
+      "category": "Sedan",
+      "capacity": 4
+    }
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Important notes
+The screen has:
+Brands Supported / Handled
+- Maruti Suzuki
+- Hyundai
+- Tata
+- Mahindra
+- Toyota
+- Honda
+- + Add Brand
+Therefore:
+"brands_supported": ["..."]
+should support custom values as well.
+The screen has:
+Available Vehicle Types
+- Sedan
+- SUV
+- Hatchback
+- Premium
+This is multi-select:
+"vehicle_types": [
+  "Sedan",
+  "SUV"
+]
+The screen also has:
+Taxi Fleet Cars → + Add Car
+Therefore taxi_fleet_cars should be an array of objects.
+Example with multiple cars:
+"taxi_fleet_cars": [
+  {
+    "model_name": "Maruti Dzire",
+    "registration_number": "KL01AB1234",
+    "category": "Sedan",
+    "capacity": 4
+  },
+  {
+    "model_name": "Toyota Innova",
+    "registration_number": "KL01CD5678",
+    "category": "SUV",
+    "capacity": 6
+  }
+]
+4. Doorstep Service
+POST /api/onboarding/doorstep-service
+Request Body
+{
+  "business_name": "GAYAA GATA",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    },
+    {
+      "address": "Branch Road, Kochi, Kerala",
+      "landmark": "Near Main Junction"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "vehicles_supported": [
+    "Four Wheeler / Car"
+  ],
+
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai"
+  ],
+
+  "about": "Doorstep automobile service",
+
+  "years_of_experience": 5,
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "1586635555",
+  "whatsapp_number": "5885223452",
+  "email": "example@gmail.com"
+}
+Parameters
+Notes
+The screen has:
+Vehicles Serviced / Supported
+- Two Wheeler / Bike
+- Four Wheeler / Car
+- Three Wheeler / Auto
+- Commercial Vehicle
+- Heavy Vehicle (Bus / Truck)
+- Electric Vehicle (EV)
+- + Add Vehicle Type
+So:
+"vehicles_supported": []
+should support custom vehicle types.
+Brands Supported / Handled
+- Maruti Suzuki
+- Hyundai
+- Tata
+- Mahindra
+- Toyota
+- Honda
+- + Add Brand
+So:
+"brands_supported": []
+should also support custom brands.
+The screen marks About Doorstep Service as optional.
+years_of_experience is required.
+5. Towing
+POST /api/onboarding/towing
+Request Body
+{
+  "business_name": "ABC Towing Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "vehicles_supported": [
+    "Two Wheeler / Bike",
+    "Four Wheeler / Car",
+    "Three Wheeler / Auto",
+    "Commercial Vehicle",
+    "Heavy Vehicle (Bus / Truck)",
+    "Electric Vehicle (EV)"
+  ],
+
+  "valid_commercial_towing_license": true,
+  "fully_insured_transit_service": true,
+  "live_support_24x7": true,
+  "no_hidden_charges_guarantee": true,
+
+  "payment_methods": [
+    "Cash",
+    "UPI",
+    "Card",
+    "Net Banking"
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Notes
+The four Towing Credentials & Guarantees are switches:
+- Valid Commercial Towing License
+- Fully Insured Transit Service
+- 24/7 Live Support & Dispatch
+- No Hidden Charges Guarantee
+Therefore they should be stored as Boolean values.
+The screen also has:
++ Add Vehicle Type
+so vehicles_supported should support custom vehicle types.
+6. Service Station
+POST /api/onboarding/service-station
+Request Body
+{
+  "business_name": "ABC Service Station",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "vehicles_supported": [
+    "Two Wheeler / Bike",
+    "Four Wheeler / Car",
+    "Three Wheeler / Auto",
+    "Commercial Vehicle",
+    "Heavy Vehicle (Bus / Truck)",
+    "Electric Vehicle (EV)"
+  ],
+
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata",
+    "Mahindra",
+    "Toyota",
+    "Honda"
+  ],
+
+  "about": "Full-service vehicle service station",
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Notes
+Vehicles Supported:
+Two Wheeler / Bike
+Four Wheeler / Car
+Three Wheeler / Auto
+Commercial Vehicle
+Heavy Vehicle (Bus / Truck)
+Electric Vehicle (EV)
+Custom Vehicle Type
+Brands Supported:
+Maruti Suzuki
+Hyundai
+Tata
+Mahindra
+Toyota
+Honda
+Custom Brand
+Both are multi-select.
+The screen has:
+About Service Station (Optional)
+so about is optional.
+7. EV Charging Station
+POST /api/onboarding/ev-charging
+Request Body
+{
+  "business_name": "ABC EV Charging Station",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "available_ev_slots": 5,
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Notes
+The screen contains:
+* Service Radius / Area
+* Available EV Slots
+* Working Days
+* Working Hours
+* Contact Number
+* WhatsApp Number
+* Email Address
+available_ev_slots should therefore be an integer, not a string.
+8. Vehicle Detailing
+POST /api/onboarding/vehicle-detailing
+request body
+{
+  "business_name": "ABC Vehicle Detailing Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "vehicles_supported": [
+    "Two Wheeler / Bike",
+    "Four Wheeler / Car",
+    "Three Wheeler / Auto",
+    "Commercial Vehicle",
+    "Heavy Vehicle (Bus / Truck)",
+    "Electric Vehicle (EV)"
+  ],
+
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata"
+  ],
+
+  "about": "Professional vehicle detailing services",
+
+  "years_of_experience": 5,
+
+  "languages_known": [
+    "Malayalam",
+    "English",
+    "Hindi"
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+Notes
+Vehicles Serviced / Supported
+Two Wheeler / Bike
+Four Wheeler / Car
+Three Wheeler / Auto
+Commercial Vehicle
+Heavy Vehicle (Bus / Truck)
+Electric Vehicle (EV)
++ Add Vehicle Type
+So:
+"vehicles_supported": []
+should support custom vehicle types.
+Brands Supported / Handled
+Maruti Suzuki
+Hyundai
+Tata
+Mahindra
+Toyota
+Honda
++ Add Brand
+So:
+"brands_supported": []
+should support custom brands.
+Languages Known
+Malayalam
+English
+Hindi
++ Add Language
+Therefore:
+"languages_known": [
+  "Malayalam",
+  "English",
+  "Hindi",
+  "Custom Language"
+]
+should also support custom languages.
+9. Pollution Check
+{
+  "business_name": "ABC Pollution Check Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "about": "Pollution testing and certification services",
+
+  "years_of_experience": 5,
+
+  "languages_known": [
+    "Malayalam",
+    "English",
+    "Hindi"
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Important
+The screenshot shows Languages Known without a *, so based strictly on the UI it should be optional.
+It supports:
+Malayalam
+English
+Hindi
++ Add Language
+Therefore:
+"languages_known": []
+should support custom languages as well.
+10. Market Place
+Request Body
+{
+  "business_name": "ABC Market Place Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "brands_supported": [
+    "Maruti Suzuki",
+    "Hyundai",
+    "Tata"
+  ],
+
+  "popular_vehicles": [
+    {
+      "model_name": "Swift",
+      "body_type": "Hatchback",
+      "fuel_type": "Petrol"
+    }
+  ],
+
+  "available_vehicle_types": [
+    "Hatchback",
+    "Sedan",
+    "SUV",
+    "Bike",
+    "Caravan",
+    "Luxury"
+  ],
+
+  "why_choose_us": [
+    "Well maintained Vehicle",
+    "Best Price Guarantee",
+    "24/7 Support",
+    "Fuel Option",
+    "Verified Vehicles",
+    "Easy Financing"
+  ],
+
+  "vehicle_home_delivery_available": true,
+
+  "about": "Vehicle marketplace services",
+
+  "languages_known": [
+    "Malayalam",
+    "English",
+    "Hindi"
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+popular_vehicles is a repeatable list. Each vehicle must contain the vehicle model/name, body type and fuel type. Please confirm the exact parameter names and allowed values.
+11. Vehicle Scrap
+{
+  "business_name": "ABC Vehicle Scrap Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "government_registered_facility": true,
+  "license_verified": true,
+  "expert_staff_technicians": true,
+  "live_support_24x7": true,
+  "no_hidden_charges_guarantee": true,
+
+  "payment_methods": [
+    "Cash",
+    "UPI"
+  ],
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Trust & Verification fields
+The UI has these five toggles:
+Government Registered Facility
+License Verified
+Expert Staff & Technicians
+24/7 Live Support & Availability
+No Hidden Charges Guarantee
+So these should be sent as Boolean values:
+{
+  "government_registered_facility": true,
+  "license_verified": true,
+  "expert_staff_technicians": true,
+  "live_support_24x7": true,
+  "no_hidden_charges_guarantee": true
+}
+12. Ambulance
+{
+  "business_name": "ABC Ambulance Motors",
+  "owner_name": "John Davis",
+
+  "locations": [
+    {
+      "address": "123, MG Road, Kochi, Kerala - 682016",
+      "landmark": "Near Metro Pillar 320"
+    }
+  ],
+
+  "service_radius": "10km",
+
+  "working_days": "Mon-Sun",
+
+  "working_hours": {
+    "open": "09:00 AM",
+    "close": "09:00 PM"
+  },
+
+  "contact_number": "7559811652",
+  "whatsapp_number": "7559811652",
+  "email": "example123@gmail.com"
+}
+Parameters
+13. Rental
+{
+  "rental": {
+    "business_name": "ABC Rental Motors",
+    "owner_name": "John Davis",
+
+    "locations": [
+      {
+        "address": "123, MG Road, Kochi, Kerala - 682016",
+        "landmark": "Near Metro Pillar 320",
+        "is_primary": true
+      }
+    ],
+
+    "service_radius": "10km",
+
+    "brands_supported": [
+      "Maruti Suzuki",
+      "Hyundai"
+    ],
+
+    "car_rental": {
+      "available_car_types": [
+        "Hatchback",
+        "Sedan",
+        "SUV",
+        "Luxury",
+        "MUV"
+      ],
+      "popular_rental_cars": [],
+      "why_choose_us": [
+        "Clean & Sanitized Cars",
+        "24x7 Roadside Assistance",
+        "Zero Security Deposit"
+      ],
+      "doorstep_car_delivery_available": true
+    },
+
+    "bike_rental": {
+      "available_bike_types": [
+        "Scooter",
+        "Cruiser",
+        "Sports Bike",
+        "Commuter Bike",
+        "Electric Bike"
+      ],
+      "popular_rental_bikes": [],
+      "why_choose_us": [
+        "Complimentary Helmets",
+        "Well Serviced Bikes",
+        "Affordable Daily / Hourly Rates"
+      ],
+      "doorstep_bike_delivery_available": true
+    },
+
+    "about": "Description about rental services",
+
+    "languages": [
+      "Malayalam",
+      "English",
+      "Hindi"
+    ],
+
+    "working_days": [
+      "Monday",
+      "Tuesday"
+    ],
+
+    "working_hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+
+    "contact_numbers": [
+      "+919876543210"
+    ],
+
+    "whatsapp_numbers": [
+      "+919876543210"
+    ],
+
+    "email": "example@gmail.com"
+  }
+}
+Car rental
+Available Car Types
+[
+  "Hatchback",
+  "Sedan",
+  "SUV",
+  "Luxury",
+  "MUV"
+]
+There is also:
++ Add Car Type   backend should support custom car types. 
+Why Choose Us — Car Rental
+[
+  "Clean & Sanitized Cars",
+  "24x7 Roadside Assistance",
+  "Zero Security Deposit",
+  "Unlimited Kilometers",
+  "Well Maintained Fleet",
+  "Doorstep Delivery Available"
+]
++ Add Reason
+So this should be an array of strings, allowing custom reasons.
+"why_choose_us": [
+  "Clean & Sanitized Cars",
+  "Zero Security Deposit",
+  "Custom Reason"
+]
+Doorstep Car Delivery
+Boolean:
+"doorstep_car_delivery_available": true
+Bike Rental
+Available Bike Types
+[
+  "Scooter",
+  "Cruiser",
+  "Sports Bike",
+  "Commuter Bike",
+  "Electric Bike"
+]
++ Add Bike Type  backend check ui and support this 
+"popular_rental_bikes": []
+Why Choose Us — Bike Rental
+Predefined options:
+[
+  "Complimentary Helmets",
+  "Well Serviced Bikes",
+  "Affordable Daily / Hourly Rates",
+  "Quick Paperless KYC",
+  "Flexible Extension",
+  "Doorstep Delivery Available"
+]
+Plus:
++ Add Reason
+So:
+"why_choose_us": [
+  "Complimentary Helmets",
+  "Quick Paperless KYC",
+  "Custom Reason"
+]
+Doorstep Bike Delivery
+Boolean:
+"doorstep_bike_delivery_available": true
+rental
+ ├── common/profile fields
+ ├── locations
+ ├── brands_supported
+ ├── car_rental
+ │    ├── available_car_types
+ │    ├── popular_rental_cars
+ │    ├── why_choose_us
+ │    └── doorstep_car_delivery_available
+ │
+ └── bike_rental
+      ├── available_bike_types
+      ├── popular_rental_bikes
+      ├── why_choose_us
+      └── doorstep_bike_delivery_available
+14. Tyre Repair
+{
+  "tyre_repair": {
+    "business_name": "ABC Tyre Repair Motors",
+    "owner_name": "John Davis",
+
+    "locations": [
+      {
+        "address": "123, MG Road, Kochi",
+        "landmark": "Near Metro",
+        "is_primary": true
+      }
+    ],
+
+    "service_radius": "10km",
+
+    "supported_tyre_brands": [
+      "MRF",
+      "CEAT",
+      "Apollo"
+    ],
+
+    "about": "Description about Tyre Repair services",
+
+    "years_of_experience": 5,
+
+    "jobs_completed": 1000,
+
+    "languages": [
+      "Malayalam",
+      "English",
+      "Hindi"
+    ],
+
+    "working_days": [],
+    "working_hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+
+    "contact_numbers": [
+      "+919876543210"
+    ],
+
+    "whatsapp_numbers": [
+      "+919876543210"
+    ],
+
+    "email": "example@gmail.com"
+  }
+}
+Predefined tyre brands
+MRF
+CEAT
+Apollo
+Bridgestone
+Michelin
+Goodyear
+JK Tyre
+There is also Add Brand, so custom tyre brands need to be supported.
+Vehicle Care
+{
+  "vehicle_care": {
+    "business_name": "ABC Vehicle Care Motors",
+    "owner_name": "John Davis",
+
+    "locations": [
+      {
+        "address": "123, MG Road, Kochi",
+        "landmark": "Near Metro",
+        "is_primary": true
+      }
+    ],
+
+    "service_radius": "10km",
+
+    "vehicles_serviced": [
+      "Two Wheeler / Bike",
+      "Four Wheeler / Car",
+      "Three Wheeler / Auto",
+      "Commercial Vehicle",
+      "Heavy Vehicle (Bus / Truck)",
+      "Electric Vehicle (EV)"
+    ],
+
+    "brands_supported": [
+      "Maruti Suzuki",
+      "Hyundai"
+    ],
+
+    "about": "Description about Vehicle Care services",
+
+    "years_of_experience": 5,
+
+    "languages": [
+      "Malayalam",
+      "English",
+      "Hindi"
+    ],
+
+    "working_days": [],
+    "working_hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+
+    "contact_numbers": [
+      "+919876543210"
+    ],
+
+    "whatsapp_numbers": [
+      "+919876543210"
+    ],
+
+    "email": "example@gmail.com"
+  }
+}
+Vehicle types
+Two Wheeler / Bike
+Four Wheeler / Car
+Three Wheeler / Auto
+Commercial Vehicle
+Heavy Vehicle (Bus / Truck)
+Electric Vehicle (EV)
+Plus:
+Add Vehicle Type
+So the backend should support custom vehicle types too.
+Brands
+Maruti Suzuki
+Hyundai
+Tata
+Mahindra
+Toyota
+Honda
+Plus custom brand.
+16. Parking
+{
+  "parking": {
+    "business_name": "ABC Parking",
+    "owner_name": "John Davis",
+
+    "locations": [
+      {
+        "address": "123, MG Road, Kochi",
+        "landmark": "Near Metro",
+        "is_primary": true
+      }
+    ],
+
+    "vehicles_serviced": [
+      "Two Wheeler / Bike",
+      "Four Wheeler / Car",
+      "Three Wheeler / Auto",
+      "Commercial Vehicle",
+      "Heavy Vehicle (Bus / Truck)",
+      "Electric Vehicle (EV)"
+    ],
+
+    "total_parking_slots": 50,
+
+    "working_days": [],
+    "working_hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+
+    "contact_numbers": [
+      "+919876543210"
+    ],
+
+    "whatsapp_numbers": [
+      "+919876543210"
+    ],
+
+    "email": "example@gmail.com"
+  }
+}
+Vehicle types
+Same set shown in the UI:
+Two Wheeler / Bike
+Four Wheeler / Car
+Three Wheeler / Auto
+Commercial Vehicle
+Heavy Vehicle (Bus / Truck)
+Electric Vehicle (EV)
+And custom vehicle type is supported.
+Important difference
+Parking doesn't show:
+* Service Radius
+* Brands Supported
+* About
+* Years of Experience
+* Languages
+So don't automatically send those parameters for Parking unless the backend specifically defines them as common fields.
+17. Accessories
+{
+  "accessories": {
+    "business_name": "ABC Accessories Motors",
+    "owner_name": "John Davis",
+
+    "locations": [
+      {
+        "address": "123, MG Road, Kochi",
+        "landmark": "Near Metro",
+        "is_primary": true
+      }
+    ],
+
+    "service_radius": "10km",
+
+    "vehicles_serviced": [
+      "Two Wheeler / Bike",
+      "Four Wheeler / Car",
+      "Three Wheeler / Auto",
+      "Commercial Vehicle",
+      "Heavy Vehicle (Bus / Truck)",
+      "Electric Vehicle (EV)"
+    ],
+
+    "brands_supported": [
+      "Maruti Suzuki",
+      "Hyundai"
+    ],
+
+    "about": "Description about Accessories services",
+
+    "years_of_experience": 5,
+
+    "working_days": [],
+    "working_hours": {
+      "open": "09:00",
+      "close": "21:00"
+    },
+
+    "contact_numbers": [
+      "+919876543210"
+    ],
+
+    "whatsapp_numbers": [
+      "+919876543210"
+    ],
+
+    "email": "example@gmail.com"
+  }
+}

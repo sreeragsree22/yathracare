@@ -1,0 +1,1854 @@
+[
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/accessories/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/accessories/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/accessories/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/accessories/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/accessories/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/accessories/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AccessoriesController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/ambulance/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ambulance/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ambulance/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ambulance/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ambulance/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ambulance/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\AmbulanceController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/auth/send-otp",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@sendOtp",
+    "middleware": [
+      "api"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/auth/verify-otp",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@verifyOtp",
+    "middleware": [
+      "api"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/doorstep-service/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/doorstep-service/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/doorstep-service/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/doorstep-service/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/doorstep-service/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/doorstep-service/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\DoorstepServiceController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/driver/dashboard",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\DriverController@dashboard",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckProviderApproval"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/driver/profile",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\DriverController@profile",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/driver/profile",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\DriverController@updateProfile",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/driver/status",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\DriverController@updateStatus",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckProviderApproval"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/ev-charging/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ev-charging/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ev-charging/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ev-charging/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ev-charging/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/ev-charging/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\EvChargingController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/fuel/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/fuel/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/fuel/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/fuel/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/fuel/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/fuel/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\FuelController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/market-place/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/market-place/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/market-place/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/market-place/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/market-place/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/market-place/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\MarketPlaceController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/mechanic/dashboard",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MechanicController@dashboard",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckProviderApproval"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/mechanic/profile",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MechanicController@profile",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/mechanic/profile",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MechanicController@updateProfile",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/mechanic/status",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MechanicController@updateStatus",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckProviderApproval"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/accessories",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\AccessoriesOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/ambulance",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\AmbulanceOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/onboarding/business-types",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@getBusinessTypes",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/doorstep-service",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\DoorstepServiceOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/ev-charging",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\EvChargingOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/fuel",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\FuelOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/market-place",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MarketPlaceOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/parking",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ParkingOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/pollution-check",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\PollutionCheckOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/rental",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\RentalOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/select-business-type",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@selectBusinessType",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/onboarding/service-catalog",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@getServiceCatalog",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/service-station",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ServiceStationOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderOnboardingController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/taxi-service",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\TaxiServiceOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/towing",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\TowingOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/tyre-repair",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\TyreRepairOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/vehicle-care",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\VehicleCareOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/vehicle-detailing",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\VehicleDetailingOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/vehicle-scrap",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\VehicleScrapOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/onboarding/workshop",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\WorkshopOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/parking/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/parking/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/parking/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/parking/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/parking/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/parking/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ParkingController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/pollution-check/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/pollution-check/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/pollution-check/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/pollution-check/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/pollution-check/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/pollution-check/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\PollutionCheckController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/provider/auth/logout",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@logout",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/provider/branches",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@index",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/provider/branches",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@store",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/provider/branches/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@show",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "PUT",
+    "uri": "api/provider/branches/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@update",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/provider/branches/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@update",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "DELETE",
+    "uri": "api/provider/branches/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@destroy",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/provider/branches/{id}/primary",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\BranchController@setPrimary",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/provider/dashboard",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@dashboard",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckProviderApproval"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/provider/onboarding/mechanic",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\MechanicOnboardingController@submitDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/provider/profile",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@profile",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/provider/status",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ProviderAuthController@status",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/providers/{providerId}/reviews",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\CustomerReviewController@index",
+    "middleware": [
+      "api"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/providers/{providerId}/reviews",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\CustomerReviewController@store",
+    "middleware": [
+      "api"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/rental/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/rental/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/rental/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/rental/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/rental/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/rental/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\RentalController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/service-station/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/service-station/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/service-station/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/service-station/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/service-station/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/service-station/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\ServiceStationController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/services/categories",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ServiceController@getCategories",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/services/category/{categoryId}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\ServiceController@getServicesByCategory",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/dashboard",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@dashboardMetrics",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/documents/{documentId}/verify",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@verifyDocument",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/dynamic-business/fields/{fieldId}/options",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@indexOptions",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/dynamic-business/fields/{fieldId}/options",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@storeOption",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/dynamic-business/types",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@indexTypes",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/dynamic-business/types",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@storeType",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/dynamic-business/types/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@updateType",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/dynamic-business/types/{typeId}/fields",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@indexFields",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/dynamic-business/types/{typeId}/fields",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdmin\\DynamicBusinessCatalogController@storeField",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/providers",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@index",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/providers/pending",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@pendingProviders",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/superadmin/providers/{id}",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@providerDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/providers/{id}/assign-business",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@assignBusinessTypes",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/superadmin/providers/{id}/status",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\SuperAdminApiController@updateProviderStatus",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum",
+      "App\\Http\\Middleware\\CheckSuperAdmin"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/taxi-service/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/taxi-service/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/taxi-service/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/taxi-service/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/taxi-service/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/taxi-service/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TaxiServiceController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/towing/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/towing/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/towing/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/towing/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/towing/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/towing/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TowingController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/tyre-repair/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/tyre-repair/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/tyre-repair/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/tyre-repair/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/tyre-repair/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/tyre-repair/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\TyreRepairController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/vehicle-care/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-care/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-care/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-care/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-care/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-care/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleCareController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/vehicle-detailing/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-detailing/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-detailing/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-detailing/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-detailing/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-detailing/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleDetailingController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/vehicle-scrap/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-scrap/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-scrap/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-scrap/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-scrap/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/vehicle-scrap/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\VehicleScrapController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "GET|HEAD",
+    "uri": "api/workshop/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@getBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/workshop/business-details",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@submitBusinessDetails",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/workshop/complete",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@completeOnboarding",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/workshop/documents",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@uploadDocuments",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/workshop/services-photos",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@submitServicesPhotos",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  },
+  {
+    "domain": null,
+    "method": "POST",
+    "uri": "api/workshop/staff-availability",
+    "name": null,
+    "action": "App\\Http\\Controllers\\Api\\Business\\WorkshopController@submitStaffAvailability",
+    "middleware": [
+      "api",
+      "App\\Http\\Middleware\\Authenticate:sanctum"
+    ]
+  }
+]

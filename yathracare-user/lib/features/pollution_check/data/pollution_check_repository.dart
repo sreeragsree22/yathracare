@@ -1,0 +1,123 @@
+import 'package:yathra_care/core/constants/app_images.dart';
+import 'package:yathra_care/core/network/dio_client.dart';
+import 'package:yathra_care/features/pollution_check/data/models/pollution_check_model.dart';
+
+class PollutionCheckRepository {
+  final DioClient dioClient;
+
+  PollutionCheckRepository({DioClient? dioClient})
+      : dioClient = dioClient ?? DioClient.instance;
+
+  Future<List<PollutionCheckModel>> fetchPollutionCheckServices() async {
+    return getMockPollutionCheckServices();
+  }
+
+  List<PollutionCheckModel> getMockPollutionCheckServices() {
+    return const [
+      PollutionCheckModel(
+        id: 'pc1',
+        name: 'AutoCare Emission Check',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.8,
+        reviewCount: 12,
+        distanceText: '2.4 km',
+        locationText: 'Vengode, TVM',
+        phoneNumber: '+91 98765 43230',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 150.0,
+        priceStartsFromPeriod: 'test',
+        servicesOffered: ['Car Emission Test', 'Bike Emission Test'],
+        experience: '5+Yrs Exp',
+        jobsCompleted: '20+',
+        workArea: 'Around 20 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'AutoCare Emission Check is a centre where your vehicle\'s emissions is checked with our reliable pollution testing service. We help ensure your vehicle meets emission standards while promoting cleaner, safer, and more responsible driving.',
+        photoCount: 10,
+        etaText: '5 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '10+Workers',
+        isVerified: true,
+      ),
+      PollutionCheckModel(
+        id: 'pc2',
+        name: 'Speedy Emission Test',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.6,
+        reviewCount: 8,
+        distanceText: '3.5 km',
+        locationText: 'Pattom, Trivandrum',
+        phoneNumber: '+91 98765 43231',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 120.0,
+        priceStartsFromPeriod: 'test',
+        servicesOffered: ['Diesel Smoke Test', 'Petrol Exhaust Test'],
+        experience: '3+Yrs Exp',
+        jobsCompleted: '15+',
+        workArea: 'Around 15 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Speedy Emission Test offers swift and certified exhaust testing for all private and commercial vehicles at pocket-friendly rates.',
+        photoCount: 10,
+        etaText: '8 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '6+Workers',
+        isVerified: true,
+      ),
+      PollutionCheckModel(
+        id: 'pc3',
+        name: 'Greenway Pollution Centre',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.7,
+        reviewCount: 19,
+        distanceText: '4.8 km',
+        locationText: 'MG Road, Kowdiar',
+        phoneNumber: '+91 98765 43232',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: false,
+        priceStartsFrom: 200.0,
+        priceStartsFromPeriod: 'test',
+        servicesOffered: ['Car Emission Test', 'Diesel Smoke Test'],
+        experience: '7+Yrs Exp',
+        jobsCompleted: '30+',
+        workArea: 'Around 25 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Greenway Pollution Centre provides official emission certificates valid all across India, using state-of-the-art testing equipment.',
+        photoCount: 10,
+        etaText: '12 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '12+Workers',
+        isVerified: true,
+      ),
+      PollutionCheckModel(
+        id: 'pc4',
+        name: 'Metro Emission Hub',
+        logoPath: AppImages.serviceCentre,
+        imagePath: AppImages.serviceCentre,
+        rating: 4.5,
+        reviewCount: 5,
+        distanceText: '5.2 km',
+        locationText: 'Kazhakkoottam, TVM',
+        phoneNumber: '+91 98765 43233',
+        openingHours: '08:00 AM - 08:00 PM',
+        isOpen: true,
+        priceStartsFrom: 180.0,
+        priceStartsFromPeriod: 'test',
+        servicesOffered: ['Bike Emission Test', 'Petrol Exhaust Test'],
+        experience: '4+Yrs Exp',
+        jobsCompleted: '12+',
+        workArea: 'Around 18 Km',
+        languages: 'Malayalam, English',
+        aboutText: 'Metro Emission Hub specialize in quick petrol exhaust tests and official certifications for two-wheelers and three-wheelers.',
+        photoCount: 10,
+        etaText: '10 mins',
+        closesAtText: '08:00 AM - 08:00 PM',
+        workers: '8+Workers',
+        isVerified: true,
+      ),
+    ];
+  }
+}

@@ -1,0 +1,39 @@
+name: yathra_care
+description: "Yathra Care - Automotive and Mechanic Services Mobile Application"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  dio: ^5.4.3+1
+  flutter_secure_storage: ^9.0.0
+  flutter_svg: ^2.0.10+1
+  cupertino_icons: ^1.0.6
+  image_picker: ^1.1.2
+  file_picker: ^11.0.3
+  share_plus: ^12.0.2
+  url_launcher: ^6.3.2
+  geolocator: ^14.0.2
+  geocoding: ^4.0.0
+  path_provider: ^2.1.6
+  open_filex: ^5.0.0
+  video_player: ^2.11.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/images/vehicles/
+    - assets/images/services/
+    - assets/images/all services/
+    - assets/icons/
